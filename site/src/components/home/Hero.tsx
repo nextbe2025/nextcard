@@ -33,18 +33,21 @@ const Hero = () => {
             <div className="mb-8 space-y-4 sm:mb-10 md:mb-12 md:space-y-5">
               <SplitHeading
                 text="Conectando pessoas, processos e tecnologia para o food service"
-                className="mx-auto max-w-[350px] text-white sm:max-w-[520px] md:max-w-[680px] xl:max-w-[980px]"
+                className="mx-auto max-w-[350px] text-[28px] leading-[1.2] text-white sm:max-w-[520px] sm:text-[34px] md:max-w-[680px] md:text-[44px] xl:max-w-[980px] xl:text-[58px] xl:leading-[1.12]"
               />
               <RevealAnimation delay={0.6}>
-                <p className="text-accent/90 mx-auto flex max-w-[350px] flex-wrap items-center justify-center gap-x-2 text-lg sm:max-w-none md:text-xl">
+                <p className="text-accent/75 mx-auto flex max-w-[350px] flex-wrap items-center justify-center gap-x-3 gap-y-1 text-lg sm:max-w-none md:text-xl">
                   <span>Soluções em:</span>
                   <RotatingText
-                    className="font-semibold text-white"
+                    className="text-[22px] leading-[1.3] font-bold text-white min-[390px]:text-[24px] md:text-[28px] xl:text-[30px]"
                     items={[
-                      { label: 'Totem de Autoatendimento', icon: <KioskIcon className="size-5 shrink-0" /> },
-                      { label: 'Totem de Autopagamento', icon: <CreditCardIcon className="size-5 shrink-0" /> },
-                      { label: 'Catracas Expedidoras', icon: <TurnstileIcon className="size-5 shrink-0" /> },
-                      { label: 'Comandas Eletrônicas', icon: <TicketIcon className="size-5 shrink-0" /> },
+                      { label: 'Totem de Autoatendimento', icon: <KioskIcon className="size-6 shrink-0 md:size-7" /> },
+                      {
+                        label: 'Totem de Autopagamento',
+                        icon: <CreditCardIcon className="size-6 shrink-0 md:size-7" />,
+                      },
+                      { label: 'Catracas Expedidoras', icon: <TurnstileIcon className="size-6 shrink-0 md:size-7" /> },
+                      { label: 'Comandas Eletrônicas', icon: <TicketIcon className="size-6 shrink-0 md:size-7" /> },
                     ]}
                   />
                 </p>
