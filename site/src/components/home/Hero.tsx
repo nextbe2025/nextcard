@@ -3,6 +3,7 @@ import SplitHeading from '../animation/SplitHeading';
 import { KioskIcon, TicketIcon, TurnstileIcon } from '../shared/BrandIcons';
 import FloatingCard from '../shared/FloatingCard';
 import CtaArrow from '../shared/CtaArrow';
+import RotatingText from '../shared/RotatingText';
 import Cta from '../shared/tracking/Cta';
 
 const Hero = () => {
@@ -31,7 +32,7 @@ const Hero = () => {
           <div className="relative z-20 flex min-h-[620px] flex-col items-center justify-center px-6 py-[100px] text-center md:min-h-[700px] md:py-[150px]">
             <div className="mb-8 space-y-5 sm:mb-10 md:mb-14">
               <RevealAnimation delay={0.1}>
-                <span className="badge text-secondary bg-white inline-flex items-center gap-1.5">
+                <span className="badge text-secondary inline-flex items-center gap-1.5 bg-white">
                   <span className="inline-flex items-center gap-1">
                     <KioskIcon className="size-4" />
                     Totens
@@ -50,13 +51,21 @@ const Hero = () => {
               </RevealAnimation>
               <div className="space-y-3">
                 <SplitHeading
-                  text="Automação comercial para food service"
-                  className="mx-auto max-w-[350px] text-white sm:max-w-[450px] md:max-w-[600px] xl:max-w-[902px]"
+                  text="Conectando pessoas, processos e tecnologia para o food service"
+                  className="mx-auto max-w-[350px] text-white sm:max-w-[520px] md:max-w-[680px] xl:max-w-[980px]"
                 />
                 <RevealAnimation delay={0.6}>
-                  <p className="text-accent/80 mx-auto max-w-[350px] sm:max-w-[500px] xl:max-w-[620px]">
-                    Tecnologia para transformar operações de consumo: totens de autoatendimento, controle de acesso com
-                    catracas e comandas eletrônicas para uma jornada mais ágil e uma operação mais eficiente.
+                  <p className="text-accent/90 mx-auto flex max-w-[350px] flex-wrap items-baseline justify-center gap-x-2 text-lg sm:max-w-none md:text-xl">
+                    <span>Soluções em:</span>
+                    <RotatingText
+                      className="font-semibold text-white"
+                      items={[
+                        'Totem de Autoatendimento',
+                        'Totem de Autopagamento',
+                        'Catracas Expedidoras',
+                        'Comandas Eletrônicas',
+                      ]}
+                    />
                   </p>
                 </RevealAnimation>
               </div>
@@ -64,21 +73,12 @@ const Hero = () => {
             <div className="flex w-full max-w-[320px] items-center justify-center gap-3 max-sm:flex-col sm:max-w-none">
               <RevealAnimation delay={0.8}>
                 <Cta
-                  href="/contato"
-                  id="hero_solicitar_cotacao"
-                  location="hero"
-                  className="btn btn-primary hover:btn-white btn-lg btn-arrow w-full sm:w-auto">
-                  <span>Solicite uma cotação</span>
-                  <CtaArrow className="size-[18px]" />
-                </Cta>
-              </RevealAnimation>
-              <RevealAnimation delay={0.9}>
-                <Cta
                   href="/#solucoes"
                   id="hero_conheca_solucoes"
                   location="hero"
-                  className="btn btn-white-v2 hover:btn-primary btn-lg w-full sm:w-auto">
+                  className="btn btn-primary hover:btn-white btn-lg btn-arrow w-full sm:w-auto">
                   <span>Conheça nossas soluções</span>
+                  <CtaArrow className="size-[18px]" />
                 </Cta>
               </RevealAnimation>
             </div>
@@ -94,7 +94,7 @@ const Hero = () => {
         />
         <FloatingCard
           icon={<TurnstileIcon />}
-          title="Controle de acesso"
+          title="Gestão de Consumo"
           subtitle="Catracas e comandas integradas"
           slow
           delay={1.1}

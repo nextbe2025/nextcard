@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const DEFAULT_URL = 'https://nextcard.com.br/';
 export const DEFAULT_TITLE = 'NEXTCARD | Automação Comercial para Food Service';
 export const DEFAULT_DESCRIPTION =
-  'Automação comercial para food service: totens de autoatendimento, controle de acesso com catracas e comandas eletrônicas para uma jornada mais ágil e uma operação mais eficiente.';
+  'Conectando pessoas, processos e tecnologia para o food service: totens de autoatendimento e autopagamento, catracas expedidoras e comandas eletrônicas para uma gestão de consumo mais ágil e eficiente.';
 export const DEFAULT_IMAGE_URL = '';
 
 const defaultMetadata: Metadata = {
