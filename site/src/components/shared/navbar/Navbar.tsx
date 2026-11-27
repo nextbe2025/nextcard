@@ -45,7 +45,7 @@ const Navbar = () => {
             <div>
               <Link href="/">
                 <span className="sr-only">Home</span>
-                <figure className="block w-[150px] pl-2 sm:w-[170px] lg:w-[198px] lg:pl-0">
+                <figure className="block w-[164px] py-1 pl-4 sm:w-[184px] sm:pl-5 lg:w-[210px] lg:pl-6">
                   <Image src={mainLogo} alt="NEXTCARD" className="block h-auto w-full dark:hidden" />
                   <Image src={mainLogoDark} alt="NEXTCARD" className="hidden h-auto w-full dark:block" />
                 </figure>
