@@ -41,11 +41,11 @@ const Navbar = () => {
           isScrolled && 'top-2',
         )}>
         <RevealAnimation direction="up" offset={100} delay={0.1} instant>
-          <div className="dark:bg-background-7 flex items-center justify-between rounded-full bg-white/60 px-2.5 py-2.5 backdrop-blur-[25px] xl:py-0">
+          <div className="dark:bg-background-7 flex items-center justify-between rounded-full bg-white/60 px-4 py-2.5 backdrop-blur-[25px] lg:px-5 xl:py-0">
             <div>
               <Link href="/">
                 <span className="sr-only">Home</span>
-                <figure className="block w-[164px] pt-2 pl-4 sm:w-[184px] sm:pl-5 lg:w-[210px] lg:pl-6">
+                <figure className="block w-[150px] sm:w-[168px] lg:w-[186px]">
                   <Image src={mainLogo} alt="NEXTCARD" className="block h-auto w-full dark:hidden" />
                   <Image src={mainLogoDark} alt="NEXTCARD" className="hidden h-auto w-full dark:block" />
                 </figure>
@@ -57,7 +57,7 @@ const Navbar = () => {
                   <li key={link.href} className="nav-item relative cursor-pointer py-2.5">
                     <Link
                       href={link.href}
-                      className="hover:border-stroke-2 dark:hover:border-stroke-7 text-tagline-1 text-secondary/60 hover:text-secondary dark:text-accent/60 dark:hover:text-accent flex items-center gap-1 rounded-full border border-transparent px-4 py-2 font-normal transition-all duration-200">
+                      className="hover:border-stroke-2 dark:hover:border-stroke-7 text-secondary/60 hover:text-secondary dark:text-accent/60 dark:hover:text-accent flex items-center gap-1 rounded-full border border-transparent px-4 py-2 text-[17px] leading-[1.5] font-normal transition-all duration-200">
                       <span>{link.label}</span>
                     </Link>
                   </li>
@@ -69,7 +69,7 @@ const Navbar = () => {
                   onMouseLeave={() => handleMenuHover(null)}>
                   <Link
                     href="/#solucoes"
-                    className="hover:border-stroke-2 dark:hover:border-stroke-7 text-tagline-1 text-secondary/60 hover:text-secondary dark:text-accent/60 dark:hover:text-accent flex items-center gap-1 rounded-full border border-transparent px-4 py-2 font-normal transition-all duration-200">
+                    className="hover:border-stroke-2 dark:hover:border-stroke-7 text-secondary/60 hover:text-secondary dark:text-accent/60 dark:hover:text-accent flex items-center gap-1 rounded-full border border-transparent px-4 py-2 text-[17px] leading-[1.5] font-normal transition-all duration-200">
                     <span>Soluções</span>
                     <span className="nav-arrow block origin-center translate-y-px transition-all duration-300">
                       <svg
@@ -89,7 +89,7 @@ const Navbar = () => {
                   <li key={link.href} className="nav-item relative cursor-pointer py-2.5">
                     <Link
                       href={link.href}
-                      className="hover:border-stroke-2 dark:hover:border-stroke-7 text-tagline-1 text-secondary/60 hover:text-secondary dark:text-accent/60 dark:hover:text-accent flex items-center gap-1 rounded-full border border-transparent px-4 py-2 font-normal transition-all duration-200">
+                      className="hover:border-stroke-2 dark:hover:border-stroke-7 text-secondary/60 hover:text-secondary dark:text-accent/60 dark:hover:text-accent flex items-center gap-1 rounded-full border border-transparent px-4 py-2 text-[17px] leading-[1.5] font-normal transition-all duration-200">
                       <span>{link.label}</span>
                     </Link>
                   </li>
@@ -97,7 +97,11 @@ const Navbar = () => {
               </ul>
             </nav>
             <div className="hidden items-center justify-center xl:flex">
-              <Cta href="/contato" id="nav_solicitar_cotacao" location="navbar" className="btn btn-md btn-primary hover:btn-secondary btn-arrow">
+              <Cta
+                href="/contato"
+                id="nav_solicitar_cotacao"
+                location="navbar"
+                className="btn btn-md btn-primary hover:btn-secondary btn-arrow">
                 <span>Solicitar Cotação</span>
                 <CtaArrow />
               </Cta>
