@@ -13,7 +13,7 @@ const Hero = () => {
           <div aria-hidden className="bg-secondary absolute inset-0 z-0 overflow-hidden">
             <iframe
               className="pointer-events-none absolute top-1/2 left-1/2 h-[300%] w-[300%] -translate-x-1/2 -translate-y-1/2 sm:h-[200%] sm:w-[200%] lg:h-[180%] lg:w-[180%]"
-              src="https://www.youtube.com/embed/CoUZjmlMkA0?autoplay=1&mute=1&loop=1&playlist=CoUZjmlMkA0&controls=0&showinfo=0&modestbranding=1&rel=0&iv_load_policy=3&playsinline=1"
+              src="https://www.youtube.com/embed/wkopdKCJfTE?autoplay=1&mute=1&loop=1&playlist=wkopdKCJfTE&controls=0&showinfo=0&modestbranding=1&rel=0&iv_load_policy=3&playsinline=1"
               title="Vídeo NEXTCARD"
               allow="autoplay; encrypted-media"
               tabIndex={-1}
