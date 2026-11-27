@@ -1,6 +1,6 @@
 import RevealAnimation from '../animation/RevealAnimation';
 import SplitHeading from '../animation/SplitHeading';
-import { KioskIcon, TicketIcon, TurnstileIcon } from '../shared/BrandIcons';
+import { CreditCardIcon, KioskIcon, TicketIcon, TurnstileIcon } from '../shared/BrandIcons';
 import FloatingCard from '../shared/FloatingCard';
 import CtaArrow from '../shared/CtaArrow';
 import RotatingText from '../shared/RotatingText';
@@ -30,45 +30,25 @@ const Hero = () => {
             }}
           />
           <div className="relative z-20 flex min-h-[620px] flex-col items-center justify-center px-6 py-[100px] text-center md:min-h-[700px] md:py-[150px]">
-            <div className="mb-8 space-y-5 sm:mb-10 md:mb-14">
-              <RevealAnimation delay={0.1}>
-                <span className="badge text-secondary inline-flex items-center gap-1.5 bg-white">
-                  <span className="inline-flex items-center gap-1">
-                    <KioskIcon className="size-4" />
-                    Totens
-                  </span>
-                  <span className="opacity-40">·</span>
-                  <span className="inline-flex items-center gap-1">
-                    <TurnstileIcon className="size-4" />
-                    Catracas
-                  </span>
-                  <span className="opacity-40">·</span>
-                  <span className="inline-flex items-center gap-1">
-                    <TicketIcon className="size-4" />
-                    Comandas
-                  </span>
-                </span>
+            <div className="mb-8 space-y-4 sm:mb-10 md:mb-12 md:space-y-5">
+              <SplitHeading
+                text="Conectando pessoas, processos e tecnologia para o food service"
+                className="mx-auto max-w-[350px] text-white sm:max-w-[520px] md:max-w-[680px] xl:max-w-[980px]"
+              />
+              <RevealAnimation delay={0.6}>
+                <p className="text-accent/90 mx-auto flex max-w-[350px] flex-wrap items-center justify-center gap-x-2 text-lg sm:max-w-none md:text-xl">
+                  <span>Soluções em:</span>
+                  <RotatingText
+                    className="font-semibold text-white"
+                    items={[
+                      { label: 'Totem de Autoatendimento', icon: <KioskIcon className="size-5 shrink-0" /> },
+                      { label: 'Totem de Autopagamento', icon: <CreditCardIcon className="size-5 shrink-0" /> },
+                      { label: 'Catracas Expedidoras', icon: <TurnstileIcon className="size-5 shrink-0" /> },
+                      { label: 'Comandas Eletrônicas', icon: <TicketIcon className="size-5 shrink-0" /> },
+                    ]}
+                  />
+                </p>
               </RevealAnimation>
-              <div className="space-y-3">
-                <SplitHeading
-                  text="Conectando pessoas, processos e tecnologia para o food service"
-                  className="mx-auto max-w-[350px] text-white sm:max-w-[520px] md:max-w-[680px] xl:max-w-[980px]"
-                />
-                <RevealAnimation delay={0.6}>
-                  <p className="text-accent/90 mx-auto flex max-w-[350px] flex-wrap items-baseline justify-center gap-x-2 text-lg sm:max-w-none md:text-xl">
-                    <span>Soluções em:</span>
-                    <RotatingText
-                      className="font-semibold text-white"
-                      items={[
-                        'Totem de Autoatendimento',
-                        'Totem de Autopagamento',
-                        'Catracas Expedidoras',
-                        'Comandas Eletrônicas',
-                      ]}
-                    />
-                  </p>
-                </RevealAnimation>
-              </div>
             </div>
             <div className="flex w-full max-w-[320px] items-center justify-center gap-3 max-sm:flex-col sm:max-w-none">
               <RevealAnimation delay={0.8}>
