@@ -63,7 +63,13 @@ const paperStyle = {
 
 const RedCheck = () => (
   <svg viewBox="0 0 24 24" fill="none" aria-hidden className="text-primary-500 size-6 shrink-0">
-    <path d="M3.5 12.8 9 18.5 20.5 5" stroke="currentColor" strokeWidth={2.6} strokeLinecap="round" strokeLinejoin="round" />
+    <path
+      d="M3.5 12.8 9 18.5 20.5 5"
+      stroke="currentColor"
+      strokeWidth={2.6}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
   </svg>
 );
 
@@ -73,13 +79,11 @@ interface PaperNotesProps {
   location?: string;
 }
 
-const PaperNotes = ({
-  ctaHref = '/contato',
-  ctaId = 'paper_notes_cta',
-  location = 'paper_notes',
-}: PaperNotesProps) => {
+const PaperNotes = ({ ctaHref = '/contato', ctaId = 'paper_notes_cta', location = 'paper_notes' }: PaperNotesProps) => {
   return (
-    <section className="bg-background-3 dark:bg-background-7 relative isolate py-[60px] lg:py-[100px]" aria-label="Chega de papelzinho">
+    <section
+      className="bg-background-3 dark:bg-background-7 relative isolate overflow-x-clip py-[60px] lg:py-[100px]"
+      aria-label="Chega de papelzinho">
       <BackgroundLines variant="vertical" />
       <div className="main-container">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-x-16">
@@ -96,8 +100,8 @@ const PaperNotes = ({
               </RevealAnimation>
               <RevealAnimation delay={0.3}>
                 <p className="max-w-[460px]">
-                  Comanda de papel, conta na calculadora e fechamento de caixa na mão dão erro e atrasam o atendimento. A{' '}
-                  <strong>NEXTCARD</strong> tira a operação do papel: do pedido ao pagamento, tudo integrado.
+                  Comanda de papel, conta na calculadora e fechamento de caixa na mão dão erro e atrasam o atendimento.
+                  A <strong>NEXTCARD</strong> tira a operação do papel: do pedido ao pagamento, tudo integrado.
                 </p>
               </RevealAnimation>
               <RevealAnimation delay={0.5}>
@@ -112,7 +116,7 @@ const PaperNotes = ({
             </div>
           </div>
 
-          <StackCards messy className="lg:col-span-7">
+          <StackCards messy className="lg:col-span-7 lg:pr-6 xl:pr-8">
             {notes.map((note, index) => (
               <StackCardItem key={note.id} index={index}>
                 <article
@@ -188,7 +192,9 @@ const PaperNotes = ({
                   <span className="bg-primary-500 flex size-11 shrink-0 items-center justify-center rounded-full text-white">
                     <CheckCircleIcon className="size-5" />
                   </span>
-                  <h3 className="text-heading-6 leading-tight font-medium text-white">Com a NEXTCARD, tudo integrado</h3>
+                  <h3 className="text-heading-6 leading-tight font-medium text-white">
+                    Com a NEXTCARD, tudo integrado
+                  </h3>
                 </div>
                 <p className="mt-5 max-w-[520px] text-[17px] leading-[1.6] text-white">
                   Pedido, consumo e pagamento no mesmo fluxo, sem etapas manuais e sem divergência no fechamento de

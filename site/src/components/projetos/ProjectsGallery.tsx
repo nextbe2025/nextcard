@@ -56,7 +56,7 @@ const items: Item[] = [
 
 const ProjectsGallery = () => {
   return (
-    <section className="bg-background-3 dark:bg-background-7 relative isolate py-14 md:py-16 lg:py-[88px] xl:py-[100px]">
+    <section className="bg-background-3 dark:bg-background-7 relative isolate overflow-x-clip py-14 md:py-16 lg:py-[88px] xl:py-[100px]">
       <BackgroundLines variant="vertical" />
       <div className="main-container space-y-12 md:space-y-14">
         <div className="mx-auto max-w-[680px] space-y-4 text-center">
@@ -108,7 +108,10 @@ const ProjectsGallery = () => {
         <RevealAnimation delay={0.1} start="top 92%">
           <div className="bg-secondary relative isolate overflow-hidden rounded-[24px] px-6 py-10 text-white md:px-12 md:py-12">
             <Image src={bgImg} alt="" aria-hidden fill sizes="1240px" className="-z-10 object-cover object-right" />
-            <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-r from-black/60 via-black/20 to-transparent" />
+            <div
+              aria-hidden
+              className="absolute inset-0 -z-10 bg-gradient-to-r from-black/60 via-black/20 to-transparent"
+            />
             <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
               <div className="space-y-2">
                 <h3 className="text-heading-4 text-white">Cada projeto começa com uma conversa</h3>

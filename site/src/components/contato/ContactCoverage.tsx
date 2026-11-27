@@ -12,7 +12,7 @@ const points = [
 
 const ContactCoverage = () => {
   return (
-    <section className="bg-background-3 dark:bg-background-7 relative isolate py-14 md:py-16 lg:py-[88px] xl:py-[100px]">
+    <section className="bg-background-3 dark:bg-background-7 relative isolate overflow-x-clip py-14 md:py-16 lg:py-[88px] xl:py-[100px]">
       <BackgroundLines variant="vertical" />
       <BackgroundMark className="text-secondary dark:text-accent w-[360px]" position="left-[1%] bottom-[2%]" />
       <div className="main-container">
