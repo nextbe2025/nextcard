@@ -42,7 +42,7 @@ const benefits: { id: number; icon: ComponentType<{ className?: string }>; title
     id: 5,
     icon: LayersIcon,
     title: 'Fácil integração',
-    text: 'Integração simples com o sistema NEXTBE e com o seu PDV, sem operação paralela.',
+    text: 'Integração simples com o seu PDV, sem operação paralela.',
   },
   {
     id: 6,
