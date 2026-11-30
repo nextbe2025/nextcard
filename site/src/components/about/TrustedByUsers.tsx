@@ -12,8 +12,8 @@ const values = [
   { label: 'Colaboração', icon: UsersIcon },
 ];
 
-// 5 values: 3 per row on the first line, 2 wider ones on the second so both rows fill the width.
-const spans = ['lg:col-span-2', 'lg:col-span-2', 'lg:col-span-2', 'lg:col-span-3', 'col-span-2 lg:col-span-3'];
+// Mobile: one full-width pill per row. From sm: 2 columns; from lg: 3 on the first row and 2 wider ones on the second.
+const spans = ['lg:col-span-2', 'lg:col-span-2', 'lg:col-span-2', 'lg:col-span-3', 'sm:col-span-2 lg:col-span-3'];
 
 const TrustedByUsers: FC = () => {
   return (
@@ -40,12 +40,12 @@ const TrustedByUsers: FC = () => {
               </p>
             </RevealAnimation>
           </div>
-          <div className="relative z-10 grid w-full grid-cols-2 gap-3 px-3 sm:px-6 lg:w-[63%] lg:grid-cols-6 lg:gap-4 lg:px-0 lg:pr-12">
+          <div className="relative z-10 grid w-full grid-cols-1 gap-3 px-5 sm:grid-cols-2 sm:px-6 lg:w-[63%] lg:grid-cols-6 lg:gap-4 lg:px-0 lg:pr-12">
             {values.map(({ label, icon: Icon }, index) => (
               <RevealAnimation delay={0.3 + index * 0.1} key={label}>
                 <span
-                  className={`text-tagline-2 flex items-center justify-center gap-2 rounded-full border border-white/20 bg-white/10 px-5 py-3.5 font-bold tracking-wide text-white uppercase backdrop-blur-md ${spans[index]}`}>
-                  <Icon className="size-4 text-white" />
+                  className={`text-tagline-2 flex min-w-0 items-center justify-center gap-2 rounded-full border border-white/20 bg-white/10 px-5 py-3.5 font-bold tracking-wide whitespace-nowrap text-white uppercase backdrop-blur-md ${spans[index]}`}>
+                  <Icon className="size-4 shrink-0 text-white" />
                   {label}
                 </span>
               </RevealAnimation>
